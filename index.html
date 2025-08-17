@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZOOP - Future Fashion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-elements">
+    <div class="floating-1"></div>
+    <div class="floating-2"></div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="logo">ZOOP</div>
+      <nav>
+        <ul>
+          <li><a href="#" class="nav-link">Home</a></li>
+          <li><a href="#featured" class="nav-link">Shop</a></li>
+          <li><a href="#" class="nav-link">Collection</a></li>
+          <li><a href="#" class="nav-link" id="cart-btn">Cart (0)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>The Future of Fashion is Here</h1>
+          <p>Discover innovative designs that blend technology with style. ZOOP redefines modern fashion for the digital age.</p>
+          <a href="#featured" class="btn">Explore Collection</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="/api/placeholder/600/800" alt="Futuristic fashion model" />
+      </div>
+    </section>
+
+    <section class="featured" id="featured">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-category="all">All</button>
+          <button class="tab-btn" data-category="tops">Tops</button>
+          <button class="tab-btn" data-category="bottoms">Bottoms</button>
+          <button class="tab-btn" data-category="accessories">Accessories</button>
+          <button class="tab-btn" data-category="footwear">Footwear</button>
+          <button class="tab-btn" data-category="wearables">Wearables</button>
+        </div>
+
+        <div class="products">
+          <!-- Product cards are here as per your original file -->
+          <div class="product-card" data-category="tops">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="NeoTech Jacket" />
+              <div class="badge">New</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">NeoTech Jacket</h3>
+              <p class="product-description">Temperature-regulating smart fabric with LED accents</p>
+              <p class="product-price">$189.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="bottoms">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Quantum Pants" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Quantum Pants</h3>
+              <p class="product-description">Ultra-lightweight, water-repellent with hidden pockets</p>
+              <p class="product-price">$129.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="accessories">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Holographic Bag" />
+              <div class="badge">Popular</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Holographic Bag</h3>
+              <p class="product-description">Color-shifting material with solar charging panel</p>
+              <p class="product-price">$99.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="tops">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Pulse Tee" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Pulse Tee</h3>
+              <p class="product-description">Biometric sensor fabric monitors heart rate and body temp</p>
+              <p class="product-price">$79.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="accessories">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Aurora Glasses" />
+              <div class="badge">Limited</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Aurora Glasses</h3>
+              <p class="product-description">AR display with color-shifting photochromic lenses</p>
+              <p class="product-price">$159.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="wearables">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Nexus Watch" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Nexus Watch</h3>
+              <p class="product-description">Holographic display with gesture control</p>
+              <p class="product-price">$249.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="footwear">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Hoverglide Shoes" />
+              <div class="badge">New</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Hoverglide Shoes</h3>
+              <p class="product-description">Shock-absorbing soles with customizable LED trim</p>
+              <p class="product-price">$179.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="bottoms">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Flex Shorts" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Flex Shorts</h3>
+              <p class="product-description">4-way stretch with moisture-wicking nanotechnology</p>
+              <p class="product-price">$69.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="wearables">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Aura Pendant" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Aura Pendant</h3>
+              <p class="product-description">Ambient light sensor with mood-based color changing</p>
+              <p class="product-price">$89.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="footwear">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Orbit Boots" />
+              <div class="badge">Popular</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Orbit Boots</h3>
+              <p class="product-description">Magnetic closures with temperature regulation</p>
+              <p class="product-price">$219.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="tops">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Nova Hoodie" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Nova Hoodie</h3>
+              <p class="product-description">Sound-reactive fiber optic threading throughout</p>
+              <p class="product-price">$149.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="accessories">
+            <div class="product-img">
+              <img src="/api/placeholder/400/400" alt="Spectrum Scarf" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Spectrum Scarf</h3>
+              <p class="product-description">App-controlled color patterns with heat retention</p>
+              <p class="product-price">$59.99</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logo">ZOOP</div>
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="cart-modal">
+    <div class="modal-content">
+      <button class="close-modal">&times;</button>
+      <h2 class="modal-title">Your Cart</h2>
+      <div id="cart-items">
+        <p>Your cart is empty</p>
+      </div>
+      <button class="btn" id="checkout-btn" style="margin-top: 20px; width: 100%;">Proceed to Checkout</button>
+
+      <div class="checkout-form" id="checkout-form">
+        <h3 class="modal-title">Checkout Details</h3>
+
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Shipping Address</label>
+          <input type="text" id="address" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" required>
+          </div>
+
+          <div class="form-group">
+            <label for="zipcode">Zip Code</label>
+            <input type="text" id="zipcode" required>
+          </div>
+
+          <div class="form-group">
+            <label for="country">Country</label>
+            <select id="country" required>
+              <option value="">Select Country</option>
+              <option value="US">United States</option>
+              <option value="CA">Canada</option>
+              <option value="UK">United Kingdom</option>
+              <option value="AU">Australia</option>
+              <option value="JP">Japan</option>
+              <option value="DE">Germany</option>
+              <option value="FR">France</option>
+              <option value="IT">Italy</option>
+              <option value="ES">Spain</option>
+              <option value="NL">Netherlands</option>
+            </select>
+          </div>
+        </div>
+
+        <h3 class="modal-title" style="margin-top: 30px;">Payment Information</h3>
+
+        <div class="form-group">
+          <label for="cardname">Name on Card</label>
+          <input type="text" id="cardname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="cardnumber">Card Number</label>
+          <input type="text" id="cardnumber" placeholder="1234 5678 9012 3456" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="expiry">Expiry Date</label>
+            <input type="text" id="expiry" placeholder="MM/YY" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cvv">CVV</label>
+            <input type="text" id="cvv" placeholder="123" required>
+          </div>
+        </div>
+
+        <div class="order-summary">
+          <h3>Order Summary</h3>
+          <div id="order-summary-content"></div>
+        </div>
+
+        <button class="btn" id="place-order-btn" style="margin-top: 20px; width: 100%;">Place Order</button>
+      </div>
+
+      <div id="success-message">
+        <h2>Order Placed Successfully!</h2>
+        <p>Thank you for shopping with ZOOP. Your order has been received and is being processed.</p>
+        <p>Order confirmation has been sent to your email.</p>
+        <button class="btn" id="continue-shopping-btn" style="margin-top: 20px;">Continue Shopping</button>
+      </div>
+
+      <div class="loading-spinner" id="loading-spinner"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
